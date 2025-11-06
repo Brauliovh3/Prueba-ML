@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+*.sqlite3
+db.sqlite3
+uploads/
+models/
+sample_data.csv
+.env
+venv/
+ml_env/
+*.log
